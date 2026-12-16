@@ -40,9 +40,10 @@ I developed MM2-AX to support the ongoing engineering and maintenance of MedsMan
 
 MM2-AX improves architectural visibility and supports informed engineering decisions as an application evolves. By making component relationships and dependencies easier to explore, the tool supports maintainability, architectural documentation, and ongoing product development.
 
-## Related Project
+## Related Projects
 
 - [MedsManager engineering showcase](https://github.com/7871376/MedsManager-Showcase)
+- [MedsManager Architecture Discovery Engine (SADE)](https://github.com/7871376/MedsManager-Architecture-Discovery-Engine-Showcase) — source-driven architecture discovery initiative conceived to support the Explorer's architectural knowledge base.
 - [Official MedsManager website](https://www.medsmanager.app)
 
 ---
